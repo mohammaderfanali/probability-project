@@ -1,39 +1,44 @@
-این مخزن شامل مجموعه تمرین‌های عملی درس آمار و احتمال مهندسی در دانشکده مهندسی کامپیوتر دانشگاه صنعتی شریف (پاییز ۱۴۰۳) است. تمامی مسائل با استفاده از زبان برنامه‌نویسی R و کتابخانه‌های مرتبط پیاده‌سازی و تحلیل شده‌اند.
+This repository contains the practical assignments for the **Engineering Statistics and Probability** course at the Department of Computer Engineering, Sharif University of Technology (Fall 2024). All problems have been implemented and analyzed using the **R programming language** and relevant libraries.
 
-👨‍💻 نویسنده: محمدرضا منعمیان
-🔢 شماره دانشجویی: 402106604
+👨‍💻 **Author:** Mohammadreza Monemian
+🔢 **Student ID:** 402106604
 
-🚀 مروری بر تمرین‌ها
-این پروژه شامل ۱۰ مسئله کاربردی است که هر یک به بررسی و پیاده‌سازی یکی از مفاهیم کلیدی آمار و احتمال می‌پردازد.
+---
 
-📈 سؤال ۱: بررسی توزیع نرمال
-در این تمرین، با تولید ۱۰,۰۰۰ نمونه از یک توزیع نرمال، ویژگی‌های آماری آن بررسی شده است. هیستوگرام داده‌ها به همراه تابع چگالی احتمال (PDF) تئوری رسم و معیارهایی مانند میانگین، واریانس، چولگی (Skewness) و کشیدگی (Kurtosis) برای تحلیل تطابق نمونه‌ها با توزیع واقعی محاسبه شده‌اند.
+## 🚀 Assignments Overview
 
-🧠 سؤال ۲: استنتاج بیزی (Bayesian Inference)
-این مسئله کاربرد استنتاج بیزی را نمایش می‌دهد. با فرض توزیع پیشین بتا (Beta) و درست‌نمایی دوجمله‌ای (Binomial)، توزیع پسین پارامتر احتمال محاسبه و رسم شده است. در نهایت، با نمونه‌برداری از توزیع پسین، میانگین و بازه اطمینان ۹۵٪ تخمین زده شده است.
+This project consists of 10 practical problems, each exploring and implementing a key concept in statistics and probability.
 
-🖼️ سؤال ۳: بخش‌بندی تصویر با مدل ترکیبی گوسی (GMM)
-در این تمرین، از مدل‌های ترکیبی گوسی (GMM) برای خوشه‌بندی و بخش‌بندی (Segmentation) تصویر استفاده شده است. داده‌های مجموعه volcano در R با یک GMM به سه ناحیه مجزا تفکیک شده و تصویر نهایی هر بخش را با رنگی متفاوت نمایش می‌دهد.
+---
 
-警 سؤال ۴: تحلیل بیزی هشدارهای سیستم
-یک تحلیل بیزی روی یک مجموعه داده شبیه‌سازی‌شده برای تشخیص خطا (Fault Detection) انجام شده است. مفاهیمی مانند احتمال پیشین خطا، نرخ هشدار درست (TPR) و نرخ هشدار اشتباه (FPR) محاسبه و با استفاده از قضیه بیز، احتمال پسین وقوع خطا تحلیل شده است.
+### 📈 Q1: Normal Distribution Analysis
 
-🧑‍🏫 سؤال ۵: تحلیل تأثیر روش تدریس با آزمون t
-در این تمرین، از آزمون t مستقل (Independent t-test) برای مقایسه میانگین نمرات دو گروه (کلاس آنلاین و حضوری) استفاده شده است. پس از تحلیل‌های توصیفی و بصری‌سازی، معناداری تفاوت میانگین‌ها ارزیابی و اندازه اثر کوهن (Cohen's d) برای سنجش بزرگی این تفاوت محاسبه شده است.
+In this exercise, 10,000 samples are generated from a normal distribution to study its statistical properties. The data's histogram is plotted alongside the theoretical **Probability Density Function (PDF)**, and metrics such as mean, variance, **skewness**, and **kurtosis** are calculated to analyze the samples' compliance with the true distribution.
 
-🚶‍♂️ سؤال ۶: شبیه‌سازی حرکت تصادفی دو‌بعدی
-این مسئله به شبیه‌سازی حرکت تصادفی (Random Walk) در فضای دو‌بعدی می‌پردازد. مسیر حرکت برای تعداد گام‌های مختلف (تا ۱۰۰۰۰ گام) شبیه‌سازی و نمودار آن رسم شده است تا الگوهای حرکتی در مقیاس‌های مختلف نمایش داده شود.
+### 🧠 Q2: Bayesian Inference
 
-🌡️ سؤال ۷: شبیه‌سازی تغییرات دما با روند فصلی
-تغییرات دمای روزانه با استفاده از یک مدل حرکت تصادفی به همراه روند فصلی سینوسی شبیه‌سازی شده است. تحلیل‌های آماری مانند میانگین، واریانس، زمان اولین عبور از یک آستانه دمایی و احتمال فعال شدن سیستم هشدار برای ۱۰۰۰ مسیر مستقل محاسبه شده است.
+This problem demonstrates the application of Bayesian inference. Assuming a **Beta prior distribution** and a **Binomial likelihood**, the **posterior distribution** of the probability parameter is calculated and plotted. Finally, the mean and a 95% confidence interval are estimated by sampling from the posterior.
 
-🔄 سؤال ۸: احتمال بازگشت به مبدأ
-در این مسئله، احتمال بازگشت به نقطه شروع پس از ۸ گام در یک حرکت تصادفی دو‌بعدی به دو روش نظری (با استفاده از فرمول‌های ترکیبیاتی) و شبیه‌سازی (با ۱۰۰۰۰ تکرار) محاسبه و نتایج هر دو روش با یکدیگر مقایسه شده‌اند.
+### 🖼️ Q3: Image Segmentation with Gaussian Mixture Models (GMM)
 
-📡 سؤال ۹: مدل‌سازی احتمال استفاده از یک منبع مشترک
-این تمرین، یک سناریوی واقعی از تخصیص منابع در شبکه را با استفاده از توزیع دوجمله‌ای مدل‌سازی می‌کند. احتمال ارسال همزمان داده توسط 
-n
- کاربر و احتمال ازدحام (Congestion) در شبکه به صورت نظری و از طریق شبیه‌سازی محاسبه شده است.
+This exercise uses **Gaussian Mixture Models (GMM)** for clustering and image segmentation. The `volcano` dataset in R is segmented into three distinct regions using a GMM, and the final image displays each segment in a different color.
 
-🤖 سؤال ۱۰: تحلیل مصرف انرژی ربات
-در این مسئله، حرکت یک ربات با گام‌های تصادفی مدل‌سازی شده و انرژی مصرفی آن برای رسیدن به یک مقصد مشخص تحلیل می‌شود. احتمال نیاز به حداقل ۷۰ واحد انرژی با استفاده از قضیه حد مرکزی (CLT) و شبیه‌سازی مونت‌کارلو تخمین زده شده و توزیع انرژی با یک هیستوگرام نمایش داده شده است.
+### 警 Q4: Bayesian Analysis of System Alerts
+
+A Bayesian analysis is performed on a simulated dataset for **fault detection**. Concepts such as the prior probability of a fault, **True Positive Rate (TPR)**, and **False Positive Rate (FPR)** are calculated. **Bayes' theorem** is then used to analyze the posterior probability of a fault occurring.
+
+### 🧑‍🏫 Q5: Analyzing Teaching Method Efficacy with a t-test
+
+This exercise uses an **independent t-test** to compare the mean scores of two groups (online vs. in-person classes). After descriptive analysis and visualization, the significance of the difference in means is assessed, and **Cohen's d** effect size is calculated to measure the magnitude of this difference.
+
+### 🚶‍♂️ Q6: 2D Random Walk Simulation
+
+This problem involves simulating a **random walk** in a 2D space. The movement path is simulated for various numbers of steps (up to 10,000) and plotted to display movement patterns at different scales.
+
+### 🌡️ Q7: Simulating Temperature Changes with a Seasonal Trend
+
+Daily temperature changes are simulated using a random walk model combined with a **sinusoidal seasonal trend**. Statistical analyses, such as mean, variance, first passage time across a temperature threshold, and the probability of system alert activation, are calculated for 1000 independent paths.
+
+### 🔄 Q8: Probability of Returning to Origin
+
+In this problem, the probability of returning to the starting point after 8 steps in a 2D random walk is calculated using two methods: **theoretically** (using combinatorial formulas) and via **simulation** (with 10,000 iterations). The results from both methods are compared
